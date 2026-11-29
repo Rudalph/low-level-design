@@ -1,0 +1,30 @@
+MEDIATOR DESIGN PATTERN
+
+1. We have 3 objects: A and B
+    |- Both want to interact with each other
+    |- So both should have reference of each other
+
+2. Now we have another object in the system: C
+    |- Now C wants to interact with A and B 
+    |- And A and B also want to interact with C
+    |- So A, B, C should have reference of each other
+
+3. So if we have N objects then we need to have N-1 interactions
+    |- So every object needs to have information of every other object
+
+4. In this architecture things are getting tightly coupled
+    |- So we use MDP to solve this problem
+
+5. Problems that MDP solves
+    |- Objects are loosely coupled
+    |- Every object dont have to store list of every other object for interactions
+
+6. How?
+    |- We have 4 objects A, B, C, D
+    |- And we have Mediator object M 
+    |- Any object A, B, C, D can call Mediator M 
+    |- Saying that send(receiver_object, message)
+
+7. Standard Defination:
+Define an object that encapsulates how a set of object interacts and promote loose coupling by 
+preventing them from referring to each other
