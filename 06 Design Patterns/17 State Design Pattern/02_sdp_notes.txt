@@ -1,0 +1,14 @@
+STATE DESIGN PATTERN
+
+1. We have an object, it can remain in 3 states
+    |- A, B, C 
+    |- When its in State A and method M1 is performed it goest to state B
+    |- When its in State B and method M2 is performed it goest to state C 
+    |- When its in State C and method M3 is performed it goest to state A 
+- We represent this architecture of states using State Machine Diagram
+
+Standard defination:
+It allows an object to alter its behaviour when its internal state changes
+the object will appear to change its class.
+
+2. Go through excalidraw diagrams and code to understand clearly
