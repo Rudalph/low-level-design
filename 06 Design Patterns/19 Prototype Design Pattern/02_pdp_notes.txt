@@ -1,0 +1,62 @@
+PROTOTYPE DESIGN PATTERN
+
+1. We have a class: A 
+    |- And we create its objects: a1, a2, a3...
+
+2. Due to any reason the creation of object is computationally heavy
+    |- Maybe because object is establishing DB connection
+    |- Or performing complex operations
+
+3. Prototype Design Pattern says
+    |- We can create one object when needed
+    |- When we need another object we create copy of 1st object
+
+4. So we are not creating new object 
+    |- So no heavy computation is done
+    |- Just copy operations which are light
+
+5. There are a few ways to implement: Prototype Design Pattern
+    |- Way 1: Python Copy Module
+        |- We create a class
+        |- We create its 1st object
+        |- 2nd time: obj2 = copy.copy(obj1)
+        |- Now indivisually we can modify and change the varibales of obj2
+        
+        |- But remember shallow copy and deep copy
+            |- Shallow copy creates a new copy but doesnt recurssively copy nested objects
+            |- Deep copy recurssively copies nested objects instead of sharing their references
+
+    |- Way 2: Python Copy Module and Clone method
+        |- We create a class
+        |- inside that class we create a method: Clone
+        |- this clone method returns copy.deepcopy(self)
+
+    |- Way 3: Copy Constructor
+        |- We create a class
+        |- In that we create a method from_existing(cls, existing_object): this is class method
+        |- This class method return a class by coping all the values from existing_object
+        |- Refer code for full understanding
+        |- We have 3 constructors
+            |- default, parameterized and copy constructor
+
+7. Advantages and Disadvantages:
+    |- Advantages
+        |- Reduces expensive initilizations
+        |- Improves flexibility
+        |- Reduces duplicate code
+        |- Supports runtime object creation
+    |- Disadvantages
+        |- Deep cpoing can be expensive
+        |- Sometimes cloning is complicated
+        |- Some references like DB connections inside the objects cant be simply copied
+
+
+Random question I came across while studying?
+1. What is @classmethod
+2. What are decorators 
+
+
+Standard Defination:
+It lets you create another object by coping (cloning)
+another instance
+
