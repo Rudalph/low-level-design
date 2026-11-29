@@ -12,3 +12,9 @@ It allows an object to alter its behaviour when its internal state changes
 the object will appear to change its class.
 
 2. Go through excalidraw diagrams and code to understand clearly
+
+3. When to apply SDP and its advantages
+    |- When we see 
+        |- Multiple states in our application
+        |- And transition from one state to another
+    |- SDP loosely couples the state
