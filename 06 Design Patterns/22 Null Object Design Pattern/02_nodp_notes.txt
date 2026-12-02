@@ -1,0 +1,49 @@
+NULL OBJECT DESIGN PATTERN
+
+1. Standard Defination:
+The Null Object Pattern is a behavioral design pattern that provides a default object 
+    |- when an actual object is unavailable, 
+    |- instead of returning None or null.
+
+2. Simple Words
+    |- Instead of checking whether an object is None every time, we provide a default object that does nothing.
+
+3. Problem
+    |- Lets say we have a abstract class 'AC'
+        |- This abstract class has a abstract method 'm1()' 
+    |- This abstract class AC is inherited by another class 'A' (this is concrete class)
+        |- Thus this concrete child class 'A' will have to define method 'm1(){.}'
+
+    |- Now we have another class Client
+        |- This client class will have reference of any class 'A'.
+            |- Now client can can 'm1()' method of class 'A' using its reference
+            |- eg: a.m1()
+    
+    |- Now the actual problem is:
+        |- what if we forgot to provide reference of class A in client class
+        |- or we by mistake provide some wrong value to reference varibale in client class
+    
+    |- So everytime we call m1 method using the reference of a we have to check
+        |- if reference of a != None
+        |- Every time providing these checks that too at many places in the code is not advised
+        |- So the solution is Null Object Design Pattern
+
+4. Null Object Design Pattern
+    |- Create a concrete class 'NullObjectOfAC' of Abstract class 'AC'
+    |- This class will also inherit the m1() method
+    |- But in the Defination of the method it will do nothing
+    |- Either return a default or remain empty
+
+    |- Now in client class
+        |- when we write reference variable we will asssign it to NullObjectOfAC() [Object of Null class]
+        |- When we create the object of client we can dynamically pass the object of class A
+        |- Lets say if we forgot to pass then too the execution will not break
+        |- As the reference varibale if assigned to null object and will simple do nothing
+
+5. One important thing to remember
+    |- The Null Object Pattern does not mean that 
+        |- we eliminate None from the entire application.
+
+    |- It means that we replace a potentially missing object with 
+        |- a valid default object that follows the same interface.
+    

@@ -1,0 +1,20 @@
+1. An anti-pattern is a bad programming practice that developers repeatedly use, 
+   often without realising its negative consequences like.
+    |- poor maintainability
+    |- increased complexity
+    |- bugs
+    |- difficulty scaling.
+
+2. Anti Patterns 
+    |- God Object: One class doing too many things.
+    |- Spaghetti Code: Code with confusing structure and dependencies.
+    |- Hard Coding: Embedding values directly into code.
+    |- Gold Plating: Add unnecessary features, enhancements, or complexity beyond what the client or requirements
+    |- Copy-Paste Programming (DRY): Duplicating code instead of reusing it.
+    |- Constructor Overloading: class has too many constructors with different combinations of parameters, making object creation confusing and difficult to maintain.
+    |- Overuse of Getter and Setters: Using getters and setters in large numbers in a class
+    |- Premature Optimization: Make the application work first then make it fast/optimization (DSA eg: Brute force first then optimization)
+    |- Overuse of Inheritance: Using inheritance excessively when composition or other approaches would be better.
+    |- Magic Numbers: Using unexplained numeric values.
+    |- Tight Coupling: Classes depending heavily on specific implementations.
+    |- Golden Hammer: Using one familiar solution for every problem, even when it's not suitable.
