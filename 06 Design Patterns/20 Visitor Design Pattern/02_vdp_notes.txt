@@ -1,0 +1,88 @@
+VISITOR DESIGN PATTERN
+
+1. We have a class A. It has following methods
+    |- m1() {.}
+    |- m2() {.}
+
+2. Now, we are getting more requirements and we have to add more methods to class A 
+    |- m3() {.}
+    |- m4() {.}
+    |- ....
+
+3. So what is happening
+    |- We are breaking
+        |- Open Close Principle
+        |- Single Responsibility Principle
+    |- Testing becomes difficult
+    |- Class A becomes complex
+
+To solve these problems we have: Visitor Design Pattern 
+
+4. Standard Defination
+Allows to add new operations to existing classes without changing their structure.
+Seperates operation from the object it operates
+
+5. Let's understand the problem in detail
+    A. We have two classes:
+        |- Developer
+        |- Manager
+
+    B. Now imagine you want to perform different operations for developer as well as for manager:
+        1. Calculate annual bonus.
+        2. Generate employee reports.
+        3. Calculate taxes.
+    
+    C. One way is to add these methods directly inside each class.
+        |- class Manager has 3 methods 
+        |- class Developer has 3 methods
+
+    D. Problem: Every time you introduce a new operation, you need to modify multiple existing classes.
+
+    E. Visitor Pattern solves this problem by separating operations from the objects on which those operations are performed.
+        |- Think of it like this:
+            |- classes A, B, C.. will contain data.
+            |- Visitor classes contain operations performed on objects of A, B, C...
+    
+    F. Instead of adding new methods to employee classes, create new Visitor classes.
+
+6. Solution: Its very simple
+Part 1 of solution:
+    |- We create the classes
+        |- Every class has its own data as usual
+        |- Data is set via constructors and setters
+    
+    |- Every class have a 'accecpt' method
+        |- This accecpt method takes an visitor object as parameter
+        |- And this visitor object which is passes as parameter, calls the appropriate method
+
+part 2 of solution:
+    |- We create the Vistor classes
+    |- Inside those Vistor classes we have different visit methods
+
+Part 3 of Solution:
+    |- We create the objects of visitor classes
+    |- We create the objects of main classes
+    |- Via the objects of main classes we call accecpt methods
+    |- passing the object of vistor as parameter
+
+7. What is Double Dispatch?
+    |- Normally python decides which method to execute based on object 
+    |- But in VDP to perform appropriate method 2 objects are used 
+        |- The main class object
+        |- Visitor class object
+
+8. When should you use Visitor Pattern?
+    Use it when:
+        |- You have multiple classes with a relatively stable structure.
+        |- You frequently need to add new operations to those classes.
+        |- You want to keep operations separate from the actual objects.
+        |- You don't want to keep modifying existing classes whenever you add a new operation.
+
+9. Strategy Design Pattern Vs Visitor Design Pattern
+    |- What are behaviours: Fly Walk Talk
+    |- Types of behaviour: Fly_with_wings, Fly_with_jet, , walk_with_skates
+
+    |- When behaviour are getting added: Visitor design Pattern
+    |- For example: Swin, Crawl etc.
+
+    |- When behaviour are fixed but types of behaviour are getting added: Strategy Design Pattern
