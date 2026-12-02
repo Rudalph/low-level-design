@@ -1,0 +1,47 @@
+MEMENTO DESIGN PATTERN
+
+1. We have an Object: Obj 
+    |- The states of object keep on changing
+    |- Obj', Obj'', Obj''' ...
+
+2. Lets say at any point the object Obj is at any state Obj'''
+    |- And the application wants to know its previous state or previous to previous state and back further
+    |- Then we use Memento Design Pattern 
+    |- We need to actually store the snapshots of the object every time when it changes states
+
+3. We have 3 Keywords
+    |- Memento
+    |- Originator
+    |- Caretaker
+
+4. Details of Keywords:
+    |- Originator: The object whoes state changes
+    |- Memento: The screenshot / snapshot that we take when state changes
+    |- Caretaker: It stores all the screenshot/snapshots (It might have list, or map etc)
+
+5. Implementation
+    |- We create a Originator Class
+        |- Database
+            |- It has db-dicts and CRUD operations
+            |- It has more 2 methods: 
+                |- create_memento (creates the snapshot)
+                |- restore_memento (rolls back database to previous/original state)
+
+    |- Now we create the Memento Class
+        |- Memento class is actually the screenshot / snapshots
+        |- In its constructor we will have db = none
+        |- It will have 2 methods
+            |- set_memento
+            |- get_memento
+        |- Every memento object represents a screenshot / snapshot
+
+    |- Now Create a CareTaker Class
+        |- It has Database class Object
+        |- For this object it can perform CRUD operations
+        |- But before performing any opeartions it will execute create_memento method
+        |- If the operation is successfull - good to go 
+        |- Else execute restore_memento method
+
+6. Standard Defination
+Provides and ability to take snapshot of an object at various point in time and provide undo
+capabilities to a previous state

@@ -1,0 +1,44 @@
+1. Creational Patterns (5)
+    |- Singleton 
+    |- Factory Method 
+    |- Abstract Factory 
+    |- Builder
+    |- Prototype
+
+2. Structural Patterns (7)
+    |- Adapter
+    |- Bridge
+    |- Composite
+    |- Decorator
+    |- Facade
+    |- Flyweight
+    |- Proxy
+
+3. Behavioral Patterns (11)
+    |- Chain of Responsibility
+    |- Command
+    |- Interpreter
+    |- Iterator
+    |- Mediator
+    |- Memento
+    |- Observer
+    |- State
+    |- Strategy
+    |- Template Method
+    |- Visitor
+
+4. Nine important design patterns
+    |- A. Singleton
+    |- B. Factory Method
+    |- C. Abstract Factory
+    |- D. Builder
+    |- E. Adapter
+    |- F. Decorator
+    |- G. Proxy
+    |- H. Observer
+    |- I. Strategy
+
+5. Definations:
+    |- Creational Design Patterns: Deal with how objects are created.
+    |- Structural Design Patterns: Deal with how classes and objects are connected or combined to form larger structures.
+    |- Behavioral Design Patterns: Deal with how objects communicate and interact with each other.

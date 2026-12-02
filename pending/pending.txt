@@ -1,7 +1,5 @@
 1. Two design patterns - Youtube
-2. One Design Pattern - Notes | Screenshot
-3. List of Important Design Patterns - Chat GPT PC 
+
 4. practice from Youtube + Personal Plan of practice + SOLID pending practice
-5. SOLID principles Chat GPT chats - Mobile
-6. Notes in mobile - Interview Tips | Some problems desc | some pending points
+
 7. Check pdf in the pending folder

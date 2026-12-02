@@ -150,3 +150,10 @@ BRIDGE DESIGN PATTERN
     |- forced to follow a predefined sequence of steps. You cannot move to the next step without completing the current one.
     |- In normal builder we return the object of Product
     |- But in step we break every method in class and class 1 returs the object of next class in sequence
+
+10. Some additional points
+    |- In build function/method we can add validations
+    |- Immutability is acheived: 
+            |- If we want to chnage one parameter, we have to rebuild entire object 
+    |- Chaining methods are called intermediate methods 
+    |- Final method build() is called termination method 
