@@ -1,5 +1,1 @@
-1. Two design patterns - Youtube
-
 4. practice from Youtube + Personal Plan of practice + SOLID pending practice
-
-7. Check pdf in the pending folder
