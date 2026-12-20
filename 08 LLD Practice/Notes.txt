@@ -1,0 +1,15 @@
+1. We are given a problem statement
+
+2. We need to gather requirements
+    |- Functional requirements: Related to product and Business Logic
+    |- Non Functional Requirements: Not directly related to business Logic
+
+3. Flow Discussion
+
+4. UML
+
+5. Code
+
+6. We have 2 approach
+    |- Bottom Up (Smaller Objects 1st later bigger objects)
+    |- Top Down (Bigger Objects 1st later smaller objects)
