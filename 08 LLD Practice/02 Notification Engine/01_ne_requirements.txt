@@ -1,0 +1,6 @@
+Functional and Non-Functional Requirements:
+    |- Plug and Play
+    |- Extensible: SMS, Email, Popup
+    |- Dynamically Extensible: Add header, footer etc to notifications
+    |- Store all notifications
+    |- Log all notifications
