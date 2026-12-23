@@ -1,0 +1,5 @@
+Functional Requirements
+    |- Should support multiple providers [Razorpay, Paytm, Stripe]
+    |- We should be able easily add new gateways in future
+    |- There should be standard payment flow with required validations
+    |- Error handling and retries mechanism
