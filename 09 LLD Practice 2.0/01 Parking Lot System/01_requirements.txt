@@ -1,0 +1,29 @@
+Design a Parking Lot System
+
+a. Question
+    |- Design a simple Parking Lot Management System.
+    |- A parking lot has multiple parking spaces where vehicles can be parked.
+    |- When a vehicle enters, the system should assign it an available parking space. 
+    |- When the vehicle leaves, the parking space should become available again.
+    |- Design the system to handle these basic operations.
+
+b. Functional Requirements
+    1. The parking lot should have multiple parking spaces.
+    2. The system should support two types of vehicles: Cars and Bikes.
+    3. A vehicle should be assigned an available parking space when it enters.
+    4. A vehicle should be able to leave the parking lot.
+    5. Once a vehicle leaves, its parking space should become available.
+    6. The system should be able to show all available parking spaces.
+
+c. Non-Functional Requirements
+    1. The system should be easy to understand and maintain.
+    2. The system should be designed using OOP principles.
+    3. The system should handle multiple parking operations reliably.
+
+Your task
+    Try designing the system independently.
+    Think about:
+        |- What classes would you create?
+        |- What attributes and methods would each class have?
+        |- How would these classes interact?
+        |- Which relationships would you establish between them?

@@ -1,0 +1,46 @@
+- I am preparing for my low level system design
+- I have completed following topics
+- [OOPS, SOLID, UMLs, 23 Design Patterns]
+- [Questions: Food Delivery Application, Notification Engine, Payment Gateway]
+- All these I have covered from a YouTube Playlist
+- 0th Phase of my preparation was learning concepts and design patterns etc. from videos
+- 1st phase of my preparation was solving questions by watching videos
+- Now I want to enter in 2nd phase of my preparation where I will be generation the questions from you.
+
+
+Format of the question:
+a. Question
+b. Functional Requirements
+c. Non Functional Requirements
+
+
+Details about the question I want:
+- I want a very basic question (Level 0 question)
+(As of now whatever I have learned is by watching and solving question which were in YouTube playlist)
+- Question should be easy, simple, straightforward, clear, crisp and to the point. The language of the question should be very easy going.
+
+
+Note:
+- This is the 1st day of my preparation phase 2
+- Next time onwards I will mention you  what all previous questions we solved and what level question I want or I expect
+
+
+Lets goo.
+
+
+
+
+===============================================
+
+
+
+
+This is the 1st attempt I have made
+- I have created the UML of parking lot as per the question and requirements given
+- I want you to point out my errors
+- Suggestions
+- Improvements
+- What I have done correctly
+- Any addition comments, feedback or any point you want to mention
+
+Keep your answer short crisp to the point clear and very simple
