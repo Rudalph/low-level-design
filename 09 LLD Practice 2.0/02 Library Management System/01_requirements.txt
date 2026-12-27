@@ -1,0 +1,27 @@
+1. Question: Library Management System
+    |- Design a simple Library Management System.
+    |- A library has multiple books, and users can borrow and return books.
+    |- The system should 
+        |- allow a librarian to manage books
+        |- users to borrow or return available books.
+
+2. Functional Requirements
+    |- 1. The librarian should be able to add new books to the library.
+    |- 2. The librarian should be able to remove books from the library.
+    |- 3. Users should be able to view all available books.
+    |- 4. Users should be able to borrow an available book.
+    |- 5. Users should be able to return a borrowed book.
+    |- 6. The system should maintain the borrowing status of each book.
+
+3. Non-Functional Requirements
+    |- 1. The system should be easy to use and understand.
+    |- 2. The system should maintain accurate book availability.
+    |- 3. The system should prevent two users from borrowing the same book simultaneously.
+    |- 4. The system should be easy to maintain and extend.
+
+Your task: Try designing the system independently.
+    |- Identify the classes.
+    |- Identify their attributes and methods.
+    |- Establish relationships between classes.
+    |- Draw the UML class diagram.
+    |- Apply SOLID principles wherever appropriate.
