@@ -1,0 +1,34 @@
+Student Management System
+
+a. Question
+    |- Design a simple Student Management System.
+    |- The system should allow an administrator to manage students in a school or college.
+    |- The administrator should be able to 
+        |- add new students, 
+        |- view student details, 
+        |- update student information, 
+        |- and remove students from the system.
+
+Note: Each student should have a unique ID, name, age, email address, and course.
+
+b. Functional Requirements
+    1. The system should allow the administrator to add a new student.
+    2. Each student should have a unique student ID.
+    3. The system should allow the administrator to view all students.
+    4. The system should allow the administrator to search for a student using their ID.
+    5. The system should allow the administrator to update student details.
+    6. The system should allow the administrator to remove a student from the system.
+
+c. Non-Functional Requirements
+    1. The system should be easy to use.
+    2. The system should maintain accurate student information.
+    3. The system should prevent duplicate student IDs.
+    4. The system should respond quickly to user requests.
+    5. The system should be easy to maintain and extend.
+
+Your task: Try solving this independently:
+    |- Identify the classes.
+    |- Identify their attributes and methods.
+    |- Establish relationships between classes.
+    |- Draw the UML class diagram.
+    |- Implement the design using Python.
