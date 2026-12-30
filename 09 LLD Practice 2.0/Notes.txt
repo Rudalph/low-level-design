@@ -1,11 +1,11 @@
-- I am preparing for my low level system design
-- I have completed following topics
-- [OOPS, SOLID, UMLs, 23 Design Patterns]
-- [Questions: Food Delivery Application, Notification Engine, Payment Gateway]
-- All these I have covered from a YouTube Playlist
-- 0th Phase of my preparation was learning concepts and design patterns etc. from videos
-- 1st phase of my preparation was solving questions by watching videos
-- Now I want to enter in 2nd phase of my preparation where I will be generation the questions from you.
+-I am preparing for my low level system design
+-I have completed following topics
+-[OOPS, SOLID, UMLs, 23 Design Patterns]
+-[Questions: Food Delivery Application, Notification Engine, Payment Gateway]
+-All these I have covered from a YouTube Playlist
+-0th Phase of my preparation was learning concepts and design patterns etc. from videos
+-1st phase of my preparation was solving questions by watching videos
+-Now I want to enter in 2nd phase of my preparation where I will be generation the questions from you.
 
 
 Format of the question:
@@ -21,9 +21,10 @@ Details about the question I want:
 
 
 Note:
-- This is the 1st day of my preparation phase 2
-- Next time onwards I will mention you  what all previous questions we solved and what level question I want or I expect
-
+- This is the 4th day of my preparation phase 2
+day 1: Parking Lot
+day 2: Library Management System
+day 3: Student Management System
 
 Lets goo.
 

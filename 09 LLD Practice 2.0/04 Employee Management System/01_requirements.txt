@@ -1,0 +1,39 @@
+Employee Management System
+
+a. Question
+    |- Design a simple Employee Management System where a company can manage its employees.
+    |- The system should allow the company to 
+        |- add new employees, 
+        |- view employee details, 
+        |- update employee information, 
+        |- and remove employees.
+
+Each employee should have basic information such as 
+    |- Employee ID, 
+    |- Name, 
+    |- Age, 
+    |- Email, 
+    |- Department, 
+    |- and Salary.
+
+b. Functional Requirements
+    |- 1. The system should allow adding a new employee.
+    |- 2. The system should allow viewing all employees.
+    |- 3. The system should allow viewing details of a particular employee using their Employee ID.
+    |- 4. The system should allow updating employee information.
+    |- 5. The system should allow deleting an employee.
+    |- 6. Each employee should have a unique Employee ID.
+
+c. Non-Functional Requirements
+    |- 1. The system should be easy to use.
+    |- 2. The system should be easy to maintain and extend.
+    |- 3. The system should validate employee information before saving it.
+    |- 4. The system should handle invalid Employee IDs properly.
+
+Your task: Try solving this independently.
+Follow your usual approach:
+1. Identify the classes.
+2. Identify their attributes and methods.
+3. Establish relationships between classes.
+4. Draw the UML class diagram.
+5. Implement the solution in Python.
